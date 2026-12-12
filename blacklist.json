@@ -1,11 +1,7 @@
 {
-  "machines": [
-    "TEST-CACHE-0001"
-  ],
-  "banned_machines": [
-    "TEST-CACHE-0001"
-  ],
-  "count": 1,
-  "at": "2026-12-12 19:56:19",
-  "updated": "2026-12-12 19:56:19"
+  "machines": [],
+  "banned_machines": [],
+  "count": 0,
+  "at": "2026-12-12 19:56:43",
+  "updated": "2026-12-12 19:56:43"
 }
