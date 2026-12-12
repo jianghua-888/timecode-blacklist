@@ -1,7 +1,11 @@
 {
-  "machines": [],
-  "banned_machines": [],
-  "count": 0,
-  "at": "2026-12-12 19:57:37",
-  "updated": "2026-12-12 19:57:37"
+  "machines": [
+    "CD93-F342-1A6F-E796"
+  ],
+  "banned_machines": [
+    "CD93-F342-1A6F-E796"
+  ],
+  "count": 1,
+  "at": "2026-12-12 21:01:36",
+  "updated": "2026-12-12 21:01:36"
 }
